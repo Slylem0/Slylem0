@@ -46,10 +46,9 @@ jobs:
         run: |
           python scripts/gen_pond.py data.json koi-white/koi.gif koi-black/koi.gif assets/pond.gif
           python scripts/gen_terminal.py data.json assets/terminal.svg
-          python scripts/gen_cards.py data.json assets/cards
       - name: Commit if changed
         run: |
-          git add assets/pond.gif assets/terminal.svg assets/cards
+          git add assets/pond.gif assets/terminal.svg
           if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

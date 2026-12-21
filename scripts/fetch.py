@@ -21,8 +21,7 @@ def call(url, body=None):
 q = """query($l:String!){ user(login:$l){
   contributionsCollection{ contributionCalendar{ totalContributions
     weeks{ contributionDays{ date contributionCount contributionLevel } } } }
-  repositories(ownerAffiliations:OWNER, privacy:PUBLIC, first:100, orderBy:{field:STARGAZERS, direction:DESC}){
-    totalCount nodes{ name stargazerCount } }
+  repositories(ownerAffiliations:OWNER, privacy:PUBLIC){ totalCount }
   followers{ totalCount } } }"""
 u = call("https://api.github.com/graphql", {"query": q, "variables": {"l": LOGIN}})["data"]["user"]
 cal = u["contributionsCollection"]["contributionCalendar"]
@@ -59,6 +58,5 @@ commits.sort(key=lambda c: c["date"], reverse=True)
 
 json.dump({"login": LOGIN, "total": cal["totalContributions"], "streak": streak, "best": best,
            "repos": u["repositories"]["totalCount"], "followers": u["followers"]["totalCount"],
-           "stars": {r["name"]: r["stargazerCount"] for r in u["repositories"]["nodes"] if r["stargazerCount"]},
            "weeks": weeks, "commits": commits[:4], "generated": today}, open(OUT, "w"), indent=1)
 print(f"{OUT}: {cal['totalContributions']} contributions, streak {streak}, best {best}, {len(commits[:4])} commits")

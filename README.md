@@ -11,29 +11,37 @@
 
 </div>
 
-## `$ cat about.yaml wins.log`
+## `$ ls ~/projects`
 
-<p align="center">
-<a href="https://www.linkedin.com/in/pablo-nicolas-marin"><img src="./assets/cards/about.svg" width="416" alt="About me. Studying Systems Engineering at Universidad del Valle. AWS Certified Cloud Practitioner. AWS Student Builder Group Leader. Focus: serverless backends on AWS, AI agents on Amazon Bedrock, Linux tooling. Into math, logic, algorithms, cybersecurity and a bit of quantum. Next: AWS Solutions Architect Associate." /></a>
-<a href="https://awsunivalle.dev"><img src="./assets/cards/wins.svg" width="416" alt="Wins of 2026. Three awards at the Qollab × IonQ Quantum Hackathon, local round: Best of Quantum Unlocked, Most Impact and Best Documentation. Winner of the Think Big challenge at the AWS Community Leadership Summit in Bogotá. 7th place in the AWS AI League. Speaker at AWS Community Day Perú. Leader of the AWS Student Builder Group Univalle, whose team ran 38 events with 1,800+ registrations." /></a>
-<br/>
-<sub>Quantum awards are from the local round, with <a href="https://github.com/Slylem0/quantum_dice">Quantum Dice</a> · my community: <a href="https://awsunivalle.dev">awsunivalle.dev</a></sub>
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/desktop-still.webp" />
+  <img src="./assets/desktop.webp" width="100%" alt="My tiling desktop playing recordings of my projects. The portfolio terminal is asked: should I hire Pablo? Three AI cores answer yes and it prints APPROVED 3-0. Ojo de Dios tracks an aircraft in night vision and thermal. Grandma's Bouncer blocks a scam email and then pays the real bill. An event passport opens, a haircut gets booked, and a Constancia certificate is verified." />
+</picture>
 
-## `$ ls ~/projects --featured`
+<sub>These are recordings of the running apps. The 3-0 is what the cores answered on December 21; <a href="https://main.dx1vkp1smlyu7.amplifyapp.com">ask them yourself</a>: press Super, then T.</sub>
 
-<p align="center">
-<a href="https://awsreinventulua.cloud"><img src="./assets/cards/reinvent.svg" width="416" alt="re:Invent Watch &amp; Build Tuluá: digital passport for a community event. 100+ people at once, 6,732 requests, 0 server errors. Go, Lambda, DynamoDB, CloudFront, Terraform." /></a>
-<a href="https://shaggybarber.com"><img src="./assets/cards/barber.svg" width="416" alt="Shaggy Barber: booking platform for a real barbershop, with no double booking. TypeScript, CDK, Lambda, DynamoDB, Cognito." /></a>
-<a href="https://github.com/Slylem0/constancia"><img src="./assets/cards/constancia.svg" width="416" alt="Constancia: informal workers show their income with payments both sides confirm and a QR certificate. Next.js, Amplify Gen 3, Postgres, Bedrock." /></a>
-<a href="https://github.com/Slylem0/portafolio"><img src="./assets/cards/space.svg" width="416" alt="SEE YOU SPACE BUILDER: my portfolio, a secret tiling desktop and three AI cores that vote. Astro, Amplify, Lambda, Bedrock, DynamoDB." /></a>
-<a href="https://github.com/Slylem0/grandmas-bouncer"><img src="./assets/cards/bouncer.svg" width="416" alt="Grandma's Bouncer: a guardrail that stops scam emails from hijacking an AI assistant. Python, Strands Agents, Decider 2B, Bedrock." /></a>
-<a href="https://github.com/Slylem0/omarchy-display-switch"><img src="./assets/cards/display.svg" width="416" alt="Omarchy Display Switch: Win+P for Hyprland, with duplicate, extend and second screen only. QML, Shell, Hyprland." /></a>
-<br/>
-<sub>Click a window to open it. Live: <a href="https://constancia.amplify.app">Constancia</a> · <a href="https://main.dx1vkp1smlyu7.amplifyapp.com">SEE YOU SPACE BUILDER</a> · Video: <a href="https://youtu.be/OS2RwfqWgh8">Grandma's Bouncer</a></sub>
-</p>
+**[SEE YOU SPACE BUILDER](https://github.com/Slylem0/portafolio)** is my portfolio. Press <kbd>Super</kbd> and the page turns into a tiling desktop with a shell. `triad` sends your question to three personas on Amazon Nova Lite, and the majority wins.
 
-<sub>More: [Ojo de Dios Cali](https://github.com/Slylem0/ojo-de-dios-cali) (live aircraft over my city) · [Silencio No](https://d3bamp572w6amp.cloudfront.net) (serverless clock for legal deadlines) · [Image filters on EKS](https://github.com/Slylem0/infra-filtros-mejorado) (C++ and OpenMP) · [ak820-linux](https://github.com/Slylem0/ak820-linux) (Rust app for my keyboard) · [Locked In](https://github.com/Slylem0/omarchy-locked-in) (focus timer for Omarchy) · [Dr. Cloud](https://github.com/Slylem0/AWS-Weekend-challenge) (AWS error triage agent)</sub>
+**[Shaggy Barber](https://shaggybarber.com)** takes the bookings for a barbershop in Buga. If two people confirm the same slot at the same moment, DynamoDB accepts one transaction and the other person gets a 409, so nobody shares a chair. I built it alone. It has 723 tests and runs for under US$2 a month.
+
+**[re:Invent Watch & Build Tuluá](https://awsreinventulua.cloud)** was the digital passport for a community event, built by three of us in four weeks with Go and Terraform. On December 4 it served 6,732 requests with no server errors and a 64 ms median. The CI server wakes up on every push and turns itself off after 20 idle minutes.
+
+**[Grandma's Bouncer](https://github.com/Slylem0/grandmas-bouncer)** protects an AI assistant that pays a 72-year-old's bills. When a scam email asks it to change an account number, a 2B model checks whether she ever asked for that. It blocked 95.5% of the attacks in my held-out test, in 0.19 s per check. Nova 2 Lite blocked all of them, but took 2.5 s. [Video](https://youtu.be/OS2RwfqWgh8)
+
+**[Constancia](https://github.com/Slylem0/constancia)** is for people paid in cash who have no pay slips to show a landlord. The worker records a payment, the client confirms it, and anyone can check the certificate without an account. It also says what it does not prove. [Open a demo certificate](https://constancia.amplify.app/v#t=007qWIreR-yJStdoSeWe2lkOngqXaEzUocBRqaHUQBQ)
+
+**[Ojo de Dios Cali](https://github.com/Slylem0/ojo-de-dios-cali)** shows the aircraft broadcasting their position within 280 km of Cali, over 3D terrain, with night vision because the name comes from *Fast & Furious 7*. [Live map](https://d1im1mt9hnfpi0.cloudfront.net)
+
+I also write tools for my own desktop. [Display Switch](https://github.com/Slylem0/omarchy-display-switch) remembers rotation per screen, so a projector doesn't come up upside down because the last monitor was. [ak820-linux](https://github.com/Slylem0/ak820-linux) replaces the Windows-only app for my keyboard, in Rust.
+
+## `$ git log --graph`
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/year-narrow.svg" />
+  <img src="./assets/year.svg" width="100%" alt="My 2026 as a git graph, newest first. December: leader of the AWS Student Builder Group Univalle. December 4: re:Invent Watch &amp; Build Tuluá goes live. November: won the Think Big challenge at the AWS Community Leadership Summit in Bogotá. November 7: SEE YOU SPACE BUILDER. November 2: Ojo de Dios Cali. October: three awards at the Qollab × IonQ Quantum Hackathon, local round; Grandma's Bouncer; a talk at AWS Community Day Perú. September 21: first commit of Shaggy Barber. August: AWS Certified Cloud Practitioner. June: 7th in the AWS AI League. January: programming tutor at Univalle." />
+</picture>
+
+<sub>The quantum project is <a href="https://github.com/Slylem0/quantum_dice">Quantum Dice</a>. The community is at <a href="https://awsunivalle.dev">awsunivalle.dev</a>.</sub>
 
 ## `$ which --all tools`
 
