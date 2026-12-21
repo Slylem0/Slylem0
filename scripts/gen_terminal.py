@@ -81,10 +81,11 @@ tool('Bash', 'fastfetch')
 K = lambda k: sp(f'{k:<9}', C['blue'], True)
 out_lines([
     K('name') + sp('Pablo Nicolás Marín', C['text']),
-    K('role') + sp('Cloud & Backend Builder · Buga, Colombia', C['text']),
+    K('role') + sp('Cloud & Backend Builder · Valle del Cauca, Colombia', C['text']),
     K('study') + sp('Systems Engineering · Universidad del Valle', C['text']),
     K('cert') + sp('AWS Certified Cloud Practitioner', C['text']),
-    K('club') + sp('AWS Student Builder Group Univalle · Partnerships & Academy Lead', C['text']),
+    K('club') + sp('AWS Student Builder Group Leader · Univalle', C['text']),
+    K('wins') + sp('3 awards at Qollab × IonQ Quantum Hackathon · AWS Think Big challenge', C['text']),
     K('stack') + sp('Lambda · DynamoDB · Bedrock · CDK · Amplify · TypeScript · Python · C++ · Go', C['text']),
     K('setup') + sp('Omarchy · Hyprland · kitty · Neovim · Nord', C['text']),
 ])
@@ -94,10 +95,10 @@ parts.append(f'<g opacity="0"><circle cx="{X0 + 4}" cy="{y - 4.5}" r="4" fill="{
 answer = [
     sp('Pablo builds ', C['text']) + sp('serverless backends on AWS', C['snow'], True)
     + sp(' and ', C['text']) + sp('AI agents on Amazon Bedrock', C['snow'], True) + sp(',', C['text']),
-    sp('straight from a Linux terminal. Latest: ', C['text']) + sp('SEE YOU SPACE BUILDER', C['blue'], True)
-    + sp(', a portfolio with a secret', C['text']),
-    sp('tiling desktop and three AI cores that vote. Next stop: ', C['text'])
-    + sp('AWS Certified AI Practitioner', C['snow'], True) + sp('.', C['text']),
+    sp('straight from a Linux terminal. Latest: ', C['text']) + sp('Constancia', C['blue'], True)
+    + sp(', payment records that help', C['text']),
+    sp('informal workers show their income. Next stop: ', C['text'])
+    + sp('AWS Solutions Architect Associate', C['snow'], True) + sp('.', C['text']),
 ]
 for i, a in enumerate(answer):
     line_at(y, a, t + i * 0.25, XT - 8)
