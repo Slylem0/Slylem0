@@ -11,91 +11,27 @@
 
 </div>
 
-## `$ cat about.yaml`
+## `$ cat about.yaml wins.log`
 
-```yaml
-name:      Pablo Nicolás Marín
-location:  Valle del Cauca, Colombia
-studying:  Systems Engineering, Universidad del Valle
-certified: AWS Certified Cloud Practitioner
-community: AWS Student Builder Group Leader, Universidad del Valle
-focus:     serverless backends on AWS, AI agents on Amazon Bedrock, Linux tooling
-into:      math, logic, algorithms, cybersecurity, a little bit of quantum
-next:      AWS Certified Solutions Architect - Associate
-```
-
-## `$ cat wins.log`
-
-- **3 awards, Qollab × IonQ Quantum Hackathon 2026** (local round): Best of Quantum Unlocked, Most Impact and Best Documentation, with [Quantum Dice](https://github.com/Slylem0/quantum_dice)
-- **Think Big challenge winner**, AWS Community Leadership Summit, Bogotá 2026
-- **7th place**, AWS AI League 2026
-- **Speaker**, AWS Community Day Perú 2026: "From localhost to production: CI/CD with GitHub Actions and AWS"
-- **Leader** of the [AWS Student Builder Group Univalle](https://awsunivalle.dev), previously Partnerships & Academy Lead. The team ran 38 events with 1,800+ registrations in 2026
+<p align="center">
+<a href="https://www.linkedin.com/in/pablo-nicolas-marin"><img src="./assets/cards/about.svg" width="416" alt="About me. Studying Systems Engineering at Universidad del Valle. AWS Certified Cloud Practitioner. AWS Student Builder Group Leader. Focus: serverless backends on AWS, AI agents on Amazon Bedrock, Linux tooling. Into math, logic, algorithms, cybersecurity and a bit of quantum. Next: AWS Solutions Architect Associate." /></a>
+<a href="https://awsunivalle.dev"><img src="./assets/cards/wins.svg" width="416" alt="Wins of 2026. Three awards at the Qollab × IonQ Quantum Hackathon, local round: Best of Quantum Unlocked, Most Impact and Best Documentation. Winner of the Think Big challenge at the AWS Community Leadership Summit in Bogotá. 7th place in the AWS AI League. Speaker at AWS Community Day Perú. Leader of the AWS Student Builder Group Univalle, whose team ran 38 events with 1,800+ registrations." /></a>
+<br/>
+<sub>Quantum awards are from the local round, with <a href="https://github.com/Slylem0/quantum_dice">Quantum Dice</a> · my community: <a href="https://awsunivalle.dev">awsunivalle.dev</a></sub>
+</p>
 
 ## `$ ls ~/projects --featured`
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[re:Invent Watch & Build Tuluá](https://awsreinventulua.cloud)** · live
-
-Digital passport for a community event, built in 4 weeks with a team of 3. On the day: 100+ people at once, 6,732 requests, 0 server errors.
-
-`Go` `Lambda` `DynamoDB` `CloudFront` `Terraform`
-
-</td>
-<td width="50%" valign="top">
-
-**[Shaggy Barber](https://shaggybarber.com)** · live
-
-Booking platform for a real barbershop: no double booking, WhatsApp reminders, passwordless accounts and an admin panel with MFA.
-
-`TypeScript` `CDK` `Lambda` `DynamoDB` `Cognito`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[Constancia](https://github.com/Slylem0/constancia)** · [live](https://constancia.amplify.app)
-
-Payment records that both worker and client confirm, so informal workers can show their income with a certificate anyone can check by QR.
-
-`Next.js` `Amplify Gen 3` `Postgres` `Bedrock`
-
-</td>
-<td width="50%" valign="top">
-
-**[SEE YOU SPACE BUILDER](https://github.com/Slylem0/portafolio)** · [live](https://main.dx1vkp1smlyu7.amplifyapp.com)
-
-My portfolio: a secret Hyprland-style desktop with a working terminal, and three AI cores on Amazon Bedrock that vote on any question.
-
-`Astro` `Amplify` `Lambda` `Bedrock` `DynamoDB`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[Grandma's Bouncer](https://github.com/Slylem0/grandmas-bouncer)** · [demo](https://youtu.be/OS2RwfqWgh8)
-
-A guardrail that stops scam emails from hijacking an AI assistant that pays a 72-year-old's bills.
-
-`Strands Agents` `Decider 2B` `Bedrock`
-
-</td>
-<td width="50%" valign="top">
-
-**[Omarchy Display Switch](https://github.com/Slylem0/omarchy-display-switch)** · 12 stars
-
-<kbd>Win</kbd>+<kbd>P</kbd> for Hyprland: duplicate, extend or second screen only, with scale and rotation remembered per display.
-
-`QML` `Shell` `Hyprland`
-
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://awsreinventulua.cloud"><img src="./assets/cards/reinvent.svg" width="416" alt="re:Invent Watch &amp; Build Tuluá: digital passport for a community event. 100+ people at once, 6,732 requests, 0 server errors. Go, Lambda, DynamoDB, CloudFront, Terraform." /></a>
+<a href="https://shaggybarber.com"><img src="./assets/cards/barber.svg" width="416" alt="Shaggy Barber: booking platform for a real barbershop, with no double booking. TypeScript, CDK, Lambda, DynamoDB, Cognito." /></a>
+<a href="https://github.com/Slylem0/constancia"><img src="./assets/cards/constancia.svg" width="416" alt="Constancia: informal workers show their income with payments both sides confirm and a QR certificate. Next.js, Amplify Gen 3, Postgres, Bedrock." /></a>
+<a href="https://github.com/Slylem0/portafolio"><img src="./assets/cards/space.svg" width="416" alt="SEE YOU SPACE BUILDER: my portfolio, a secret tiling desktop and three AI cores that vote. Astro, Amplify, Lambda, Bedrock, DynamoDB." /></a>
+<a href="https://github.com/Slylem0/grandmas-bouncer"><img src="./assets/cards/bouncer.svg" width="416" alt="Grandma's Bouncer: a guardrail that stops scam emails from hijacking an AI assistant. Python, Strands Agents, Decider 2B, Bedrock." /></a>
+<a href="https://github.com/Slylem0/omarchy-display-switch"><img src="./assets/cards/display.svg" width="416" alt="Omarchy Display Switch: Win+P for Hyprland, with duplicate, extend and second screen only. QML, Shell, Hyprland." /></a>
+<br/>
+<sub>Click a window to open it. Live: <a href="https://constancia.amplify.app">Constancia</a> · <a href="https://main.dx1vkp1smlyu7.amplifyapp.com">SEE YOU SPACE BUILDER</a> · Video: <a href="https://youtu.be/OS2RwfqWgh8">Grandma's Bouncer</a></sub>
+</p>
 
 <sub>More: [Ojo de Dios Cali](https://github.com/Slylem0/ojo-de-dios-cali) (live aircraft over my city) · [Silencio No](https://d3bamp572w6amp.cloudfront.net) (serverless clock for legal deadlines) · [Image filters on EKS](https://github.com/Slylem0/infra-filtros-mejorado) (C++ and OpenMP) · [ak820-linux](https://github.com/Slylem0/ak820-linux) (Rust app for my keyboard) · [Locked In](https://github.com/Slylem0/omarchy-locked-in) (focus timer for Omarchy) · [Dr. Cloud](https://github.com/Slylem0/AWS-Weekend-challenge) (AWS error triage agent)</sub>
 
