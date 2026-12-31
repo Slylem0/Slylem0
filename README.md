@@ -5,9 +5,8 @@
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-main.dx1vkp1smlyu7.amplifyapp.com-2E3440?style=flat-square&logo=awsamplify&logoColor=88C0D0)](https://main.dx1vkp1smlyu7.amplifyapp.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-pablo--nicolas--marin-2E3440?style=flat-square&logo=linkedin&logoColor=88C0D0)](https://www.linkedin.com/in/pablo-nicolas-marin)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-pablo--nicolas--marin-2E3440?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSIjODhDMEQwIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTGlua2VkSW48L3RpdGxlPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/pablo-nicolas-marin)
 [![Email](https://img.shields.io/badge/Email-pnicolasmarin2007%40gmail.com-2E3440?style=flat-square&logo=gmail&logoColor=88C0D0)](mailto:pnicolasmarin2007@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-pablit0__clavito____-2E3440?style=flat-square&logo=instagram&logoColor=88C0D0)](https://www.instagram.com/pablit0_clavito__/)
 
 </div>
 
